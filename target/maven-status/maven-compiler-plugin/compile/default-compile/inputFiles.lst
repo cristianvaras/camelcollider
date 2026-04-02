@@ -1,0 +1,11 @@
+/Users/lila/camel-music-core-maven/src/main/java/com/lilasoft/camelmusic/processor/MidiPlaybackProcessor.java
+/Users/lila/camel-music-core-maven/src/main/java/com/lilasoft/camelmusic/Config.java
+/Users/lila/camel-music-core-maven/src/main/java/com/lilasoft/camelmusic/processor/OpenSCKickProcessor.java
+/Users/lila/camel-music-core-maven/src/main/java/com/lilasoft/camelmusic/processor/MidiPlaybackSequenceProcessor.java
+/Users/lila/camel-music-core-maven/src/main/java/com/lilasoft/camelmusic/processor/OpenSCHihatProcessor.java
+/Users/lila/camel-music-core-maven/src/main/java/com/lilasoft/camelmusic/processor/SuperColliderSequenceProcessor.java
+/Users/lila/camel-music-core-maven/src/main/java/com/lilasoft/camelmusic/processor/RandomNoteGeneratorProcessor.java
+/Users/lila/camel-music-core-maven/src/main/java/com/lilasoft/camelmusic/processor/OpenSynthProcessor.java
+/Users/lila/camel-music-core-maven/src/main/java/com/lilasoft/camelmusic/App.java
+/Users/lila/camel-music-core-maven/src/main/java/com/lilasoft/camelmusic/processor/event/MusicEvent.java
+/Users/lila/camel-music-core-maven/src/main/java/com/lilasoft/camelmusic/processor/OpenSCSynthProcessor.java

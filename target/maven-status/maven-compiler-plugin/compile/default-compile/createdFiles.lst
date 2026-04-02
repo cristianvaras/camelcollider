@@ -1,0 +1,11 @@
+com/lilasoft/camelmusic/processor/OpenSynthProcessor.class
+com/lilasoft/camelmusic/processor/OpenSCHihatProcessor.class
+com/lilasoft/camelmusic/processor/event/MusicEvent.class
+com/lilasoft/camelmusic/processor/MidiPlaybackProcessor.class
+com/lilasoft/camelmusic/processor/SuperColliderSequenceProcessor.class
+com/lilasoft/camelmusic/processor/OpenSCKickProcessor.class
+com/lilasoft/camelmusic/App.class
+com/lilasoft/camelmusic/processor/MidiPlaybackSequenceProcessor.class
+com/lilasoft/camelmusic/Config.class
+com/lilasoft/camelmusic/processor/OpenSCSynthProcessor.class
+com/lilasoft/camelmusic/processor/RandomNoteGeneratorProcessor.class
