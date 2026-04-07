@@ -36,7 +36,6 @@ public class OpenSCHihatProcessor implements Processor {
                         "    sig = HPF.ar(in: noise, freq: 8000) * env;\n" +
                         "    Out.ar(0, sig!2);\n" +
                         "}).add;\n";
-        
         // Build the OSC message with the /stuff address.
         List<Object> args = new ArrayList<>();
         args.add(scSynthDef);

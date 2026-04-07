@@ -28,7 +28,7 @@ public class App {
         CamelContext camelContext = main.getCamelContext();
         ProducerTemplate template = camelContext.createProducerTemplate();
 
-        MusicEvent event = new MusicEvent(60, 100, 1000);
-        template.sendBody("direct:playNote", event);
+        MusicEvent event = new MusicEvent(0, 0, 0);
+        template.sendBody("direct:start", event);
     }
 }

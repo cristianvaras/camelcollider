@@ -35,7 +35,6 @@ public class OpenSCKickProcessor implements Processor {
                         "    sig = SinOsc.ar(freq: freq, phase: 0, mul: env);\n" +
                         "    Out.ar(0, sig!2);\n" +
                         "}).add;\n";
-        
         // Build the OSC message with the /stuff address.
         List<Object> args = new ArrayList<>();
         args.add(scSynthDef);
